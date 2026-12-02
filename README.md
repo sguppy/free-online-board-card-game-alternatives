@@ -30,6 +30,7 @@ Some games used to have an official online version and now don't (licensing ende
 | Monopoly | **Richup.io** | [richup.io](https://richup.io) | Fast, polished browser Monopoly clone with private rooms. |
 | Risk | **Warzone** | [warzone.com](https://www.warzone.com) | Risk-style with thousands of custom maps. |
 | Battleship | Papergames.io | [papergames.io](https://papergames.io) | Also has Connect 4, Tic-Tac-Toe, Gomoku. |
+| Battleship | Arcajoy Sea Battle | [arcajoy.com](https://arcajoy.com/en/games/sea-battle/with-friend) | Create a room and share the invite link. No download. |
 | Connect Four | Papergames.io | [papergames.io](https://papergames.io) | Quick matches vs. friends or strangers. |
 | Yahtzee | Yatzy on CardGames.io | [cardgames.io](https://cardgames.io) | Same dice game under its generic name. |
 | Backgammon | NowPlay.gg | [NowPlay.gg](https://nowplay.gg/games/backgammon) | 100% Free - No Account Need - Matchmaking, Tournaments, Daily Puzzles |
