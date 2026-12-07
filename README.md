@@ -154,7 +154,7 @@ Beyond standard games: alternate rule sets, daily challenges, ranked ladders and
 | Pictionary | Skribbl.io | [skribbl.io](https://skribbl.io) | Custom word lists and round settings. |
 | Bridge | Bridge Base Online | [bridgebase.com](https://www.bridgebase.com) | Free robot tournaments and practice deals. |
 
-Special Mention
+### 🌟 Special Mention
 
 | Platform | Link | What It Offers |
 |---|---|---|
@@ -183,11 +183,12 @@ Tools that go beyond just playing: engine analysis, move-by-move mistake detecti
 | Blokus | Pentobi | [pentobi.sourceforge.io](https://pentobi.sourceforge.io) | Strong AI opponent at several levels, good for practice. |
 | Catan | Colonist.io | [colonist.io](https://colonist.io) | Ranked ladder and post-game stats (dice rolls, resources); no engine analysis. |
 
-Special Mention
+### 🌟 Special Mention
 
 | Platform | Link | What It Offers |
 |---|---|---|
-| **NowPlay** | [NowPlay.gg](https://nowplay.gg) | Most of their games include deep analysis, post game review, and strong ELO based bot practice. Check them out for any game not listed above.  |
+| **NowPlay** | [NowPlay.gg](https://nowplay.gg) | Most of their games include deep analysis, post game review, and strong ELO based bot practice. Check them out for any game not listed above. |
+
 ---
 
 ## 💡 Tips
