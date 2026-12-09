@@ -141,6 +141,7 @@ Beyond standard games: alternate rule sets, daily challenges, ranked ladders and
 | Chess | Chess.com | [chess.com](https://www.chess.com) | Daily puzzle, "Daily" correspondence games, variants hub (freemium). |
 | Chess variants (world) | PyChess | [pychess.org](https://www.pychess.org) | Shogi, Xiangqi, Makruk, Janggi and many more, with tournaments. |
 | Go | **OGS** | [online-go.com](https://online-go.com) | 9×9 / 13×13 / 19×19, correspondence games, site ladders, tournaments. |
+| Riichi Mahjong | Tenpai.gg | [Daily discard puzzle](https://tenpai.gg/puzzles#daily) | Play riichi mahjong online in your browser. The free daily puzzle needs no account and comes from a real match. Tenpai.gg's engine finds the solution. |
 | Go | GoProblems | [goproblems.com](https://www.goproblems.com) | Tsumego (life-and-death) puzzles for daily practice. |
 | Catan | **Colonist.io** | [colonist.io](https://colonist.io) | Seafarers and Cities & Knights–style expansions, custom maps, 1v1 and ranked modes. |
 | Risk | **Warzone** | [warzone.com](https://www.warzone.com) | Thousands of custom maps and rule settings, ladders, clans, tournaments, single-player levels. |
